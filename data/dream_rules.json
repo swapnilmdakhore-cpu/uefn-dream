@@ -1,0 +1,17 @@
+{
+  "game": "UEFN Dream",
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "roundCount": 3,
+  "roundSeconds": 180,
+  "points": {
+    "dreamShard": 100,
+    "objective": 500,
+    "survival": 50
+  },
+  "tieBreakers": [
+    "score",
+    "dreamShards",
+    "lastEliminated"
+  ]
+}
